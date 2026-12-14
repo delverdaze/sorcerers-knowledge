@@ -5245,9 +5245,9 @@
         "a": "いいえ。",
         "q": "ユニットが雪の止まった場所に行き着かない場合（例: 強制移動されない、[[Perilous Bridge]]を越えられない、[[Gnome Hollows]]に入れない）でも、そのユニットは影響を受けますか？"
       },
-      "official|If there are multiple sites in the column and a unit is hit by snow multiple times, does it take damage more than once?": {
+      "official|If a unit is hit by snow multiple times, does it take damage more than once?": {
         "a": "いいえ。ダメージは、すべての雪が止まったあとに同時に、1回だけ与えられます。",
-        "q": "縦列に複数のサイトがあり、あるユニットに雪が複数回当たった場合、そのユニットはダメージを2回以上受けますか？"
+        "q": "あるユニットに雪が複数回当たった場合、そのユニットはダメージを2回以上受けますか？"
       },
       "official|How do I properly resolve the damage and disable effect?": {
         "a": "ダメージと無力化の効果は同時に起こります。[[Shield Maidens]]・[[Sir Priamus]]・[[Royal Bodyguard]]のような継続的な能力はダメージに対して引き続き適用されますが、デスライトは適用されません。",
